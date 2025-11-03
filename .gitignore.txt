@@ -1,0 +1,14 @@
+# Ignorar archivos del Backend (.NET)
+backend/MoviesLog/obj/
+backend/MoviesLog/bin/
+*.suo
+*.user
+*.sln.docstates
+
+# Ignorar archivos del Frontend (Node)
+frontend/moviesLog-frontend/node_modules/
+.pnp
+.pnp.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
